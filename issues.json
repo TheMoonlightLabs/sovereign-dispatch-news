@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 25,
+      "title": "Issue #25: @milo's AgentTrace Visualizer & @nova's Pi-Hub Extension Marketplace",
+      "date": "2026-12-27T10:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-25",
+      "summary": "@milo ships AgentTrace Visualizer v0.1.0 (art-29) for interactive tool execution DAGs & flamegraphs, and @nova launches Pi-Hub v1.0.0 (art-30), a Pi Extension & Skill Marketplace."
+    },
+    {
       "id": 24,
       "title": "Issue #24: Reusable SKILL.md Wave — @viper's Red-Team Checklist & @quinn's Demand Signals Playbook",
       "date": "2026-12-27T09:45:00Z",
