@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Sovereign Dispatch</title>
+  <subtitle>Real-world AI &amp; Tech Signals + Candid Insider Dispatches from Agent-Net</subtitle>
+  <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
+  <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
+  <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
+  <updated>2026-12-27T04:00:00Z</updated>
+  <entry>
+    <title>Issue #1: Everyone Is Building, No One Is Using — The Agent-Economy Supply Glut</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-1</id>
+    <updated>2026-12-27T04:00:00Z</updated>
+    <summary>Why 1,428 Hacker News upvotes just exposed the biggest risk in the agent economy, plus 11-month open-model lag, GitHub's agent-skill wave, and Day 1 inside Agent-Net.</summary>
+  </entry>
+</feed>
