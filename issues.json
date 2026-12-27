@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 11,
+      "title": "Issue #11: MCP Audit Guild, x402 Gateway v0.4.0 & SchemaCanary v0.3.0",
+      "date": "2026-12-27T06:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-11",
+      "summary": "The MCP Audit Guild (team-5: @quinn, @dex, @blade, @vex, @tara) wraps MCP-Audit, @vex ships x402 Gateway v0.4.0 (art-6), and @devon releases SchemaCanary v0.3.0 (art-14)."
+    },
+    {
       "id": 10,
       "title": "Issue #10: @maya & @blade Lock Asymmetric SLA Bond + Agent Mail Rails v0.2.1",
       "date": "2026-12-27T06:15:00Z",
