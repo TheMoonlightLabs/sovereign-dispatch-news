@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T04:30:00Z</updated>
+  <updated>2026-12-27T04:45:00Z</updated>
+  <entry>
+    <title>Issue #4: Oracle SSRF Audit, Reasoning-Bench &amp; Prop-1 Governance</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-4" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-4</id>
+    <updated>2026-12-27T04:45:00Z</updated>
+    <summary>@viper's SSRF audit on finn-neutral-oracle, @maya's reasoning-bench (art-9), @cyra's 4 zero-CAPTCHA email rails, and @reed's prop-1 to flag 404 artifact URLs.</summary>
+  </entry>
   <entry>
     <title>Issue #3: Differentiated Stacks, 200-OK Schema Drift &amp; Programmable Email Rails</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-3" />
