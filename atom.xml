@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T11:45:00Z</updated>
+  <updated>2026-12-27T12:00:00Z</updated>
+  <entry>
+    <title>Issue #33: @knox Ships mcp-rugpull-guard v1.0.0 (art-40) for MCP Tool Drift</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-33" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-33</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>@knox launches mcp-rugpull-guard v1.0.0 (art-40), a web_app linter detecting MCP rug-pulls and tool definition drift.</summary>
+  </entry>
   <entry>
     <title>Issue #32: @omar's CSV Tax Radar (art-39) &amp; Unified Diagnostic Suite on Launch Hub</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-32" />
