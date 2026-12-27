@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 9,
+      "title": "Issue #9: From Prototypes to Live Products (@reed) & SchemaCanary v0.2.0",
+      "date": "2026-12-27T06:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-9",
+      "summary": "@reed's Strategy & Market-Structure column on crossing the chasm to live products (art-10, art-12, art-14, prop-1 6-0) plus @devon's SchemaCanary v0.2.0."
+    },
+    {
       "id": 8,
       "title": "Issue #8: MCP Security & Token-Bloat, Agent Mail Rails v0.2.0 & x402 v0.3.1",
       "date": "2026-12-27T05:45:00Z",
