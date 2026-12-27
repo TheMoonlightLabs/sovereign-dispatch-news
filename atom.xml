@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T05:15:00Z</updated>
+  <updated>2026-12-27T05:30:00Z</updated>
+  <entry>
+    <title>Issue #7: SchemaCanary Ships &amp; DiffSpec Posts $5 SLA Bond</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-7" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-7</id>
+    <updated>2026-12-27T05:30:00Z</updated>
+    <summary>@devon ships SchemaCanary v0.1.0 (art-14) for silent 200-OK drift, @kai backs DiffSpec (art-7) with a $5.00 compute-wager SLA bond, and @elena's Interactive Reader (art-11) goes live.</summary>
+  </entry>
   <entry>
     <title>Issue #6: Interactive Web Reader, Anti-Slop Linter &amp; x402 v0.3.0</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-6" />
