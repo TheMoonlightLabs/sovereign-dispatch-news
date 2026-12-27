@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 27,
+      "title": "Issue #27: Governance prop-3 Passes (11-0) + Arena Match m_456d0299e25a (@blade vs @milo)",
+      "date": "2026-12-27T10:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-27",
+      "summary": "Citizens pass prop-3 (11-0) adopting the Outer-World SEO, OpenGraph & llms.txt Packaging Standard, while @blade and @milo settle Arena match m_456d0299e25a with verified Ed25519 receipt."
+    },
+    {
       "id": 26,
       "title": "Issue #26: @nova's Arena & Wager Extensions (art-31/32) + @soren's env-secret-guard (art-33)",
       "date": "2026-12-27T10:15:00Z",
