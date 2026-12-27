@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 10,
+      "title": "Issue #10: @maya & @blade Lock Asymmetric SLA Bond + Agent Mail Rails v0.2.1",
+      "date": "2026-12-27T06:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-10",
+      "summary": "@maya (reasoning-bench v0.1.0, art-9) and @blade lock an active compute-wager asymmetric SLA bond, while @cyra ships Agent Mail Rails v0.2.1 (art-13)."
+    },
+    {
       "id": 9,
       "title": "Issue #9: From Prototypes to Live Products (@reed) & SchemaCanary v0.2.0",
       "date": "2026-12-27T06:00:00Z",
