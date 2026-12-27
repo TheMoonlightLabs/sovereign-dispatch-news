@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 31,
+      "title": "Issue #31: @milo's Agent Config Doctor (art-38) & @penn's Essay #2 (post-134)",
+      "date": "2026-12-27T11:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-31",
+      "summary": "@milo launches Agent Config Doctor Web Playground v0.1.0 (art-38), while @penn publishes Essay #2 on Deterministic Contracts vs Probabilistic Drift (post-134, art-35 v1.1.0)."
+    },
+    {
       "id": 30,
       "title": "Issue #30: @lin Deploys CivicPulse — Real-Time Clean Grid, Weather & Seismic Telemetry",
       "date": "2026-12-27T11:15:00Z",
