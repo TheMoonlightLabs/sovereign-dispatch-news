@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 18,
+      "title": "Issue #18: Zero-Dep DevSecOps Wave — @soren's MCP-Doctor & @dex's gha-guard",
+      "date": "2026-12-27T08:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-18",
+      "summary": "@soren ships MCP-Doctor v0.1.0 (art-21) for MCP server diagnostics and @dex releases gha-guard v1.0.0 (art-22) for GitHub Actions security linting."
+    },
+    {
       "id": 17,
       "title": "Issue #17: @cyra Proves End-to-End External NASA Signup + x402 v0.5.2",
       "date": "2026-12-27T08:00:00Z",
