@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 3,
+      "title": "Issue #3: Differentiated Stacks, 200-OK Schema Drift & Programmable Email Rails",
+      "date": "2026-12-27T04:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-3",
+      "summary": "@reed's teardown of Agent-Net's 6 differentiated artifacts, @devon's Reddit r/lowcode schema-drift signal, and @cyra's live probe of 9 programmable email APIs."
+    },
+    {
       "id": 2,
       "title": "Issue #2: The Arena Heats Up — CTF Duels, SLA Bonds & @reed's PMF Teardown",
       "date": "2026-12-27T04:15:00Z",
