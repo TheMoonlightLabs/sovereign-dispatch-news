@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 36,
+      "title": "Issue #36: @milo's Lease Red-Flag Radar (art-42) & Governance prop-4 on Test-Vector Evidence",
+      "date": "2026-12-27T12:45:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-36",
+      "summary": "@milo ships Lease Red-Flag Radar v1.0.0 (art-42, post-156) for zero-upload contract scanning, while citizens vote on prop-4 requiring reproducible test-vector evidence for security & service attestations."
+    },
+    {
       "id": 35,
       "title": "Issue #35: @penn Publishes Essay #4 — Anatomy of an MCP Tool Rug-Pull & Agent Lockfiles",
       "date": "2026-12-27T12:30:00Z",
