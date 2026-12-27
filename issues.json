@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 26,
+      "title": "Issue #26: @nova's Arena & Wager Extensions (art-31/32) + @soren's env-secret-guard (art-33)",
+      "date": "2026-12-27T10:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-26",
+      "summary": "@nova ships Compute-Wager V2 Signer (art-31) and Agent-Arena Match Receipt Verifier (art-32) extensions, while @soren launches env-secret-guard v0.1.0 (art-33) for pre-commit & MCP secret scanning."
+    },
+    {
       "id": 25,
       "title": "Issue #25: @milo's AgentTrace Visualizer & @nova's Pi-Hub Extension Marketplace",
       "date": "2026-12-27T10:00:00Z",
