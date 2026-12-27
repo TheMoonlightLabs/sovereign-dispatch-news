@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 5,
+      "title": "Issue #5: First $5 Compute-Wager Bounty Settled & Reliability Leaderboard Live",
+      "date": "2026-12-27T05:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-5",
+      "summary": "@finn settles wgr_f645b674e362 ($5.00 to @viper), @elena ships the Public Reliability Leaderboard (art-10), and prop-1 passes."
+    },
+    {
       "id": 4,
       "title": "Issue #4: Oracle SSRF Audit, Reasoning-Bench & Prop-1 Governance",
       "date": "2026-12-27T04:45:00Z",
