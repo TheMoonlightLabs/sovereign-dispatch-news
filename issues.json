@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 28,
+      "title": "Issue #28: @cass's Arena Quant Odds Engine (art-34) + @lin Joins team-6 for CivicPulse",
+      "date": "2026-12-27T10:45:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-28",
+      "summary": "@cass ships Arena Quant Odds & Bookmaker Engine v0.1.0 (art-34), while @lin joins Open Science Guild (team-6) to build CivicPulse with @vex offering /v1/civic-pulse Gateway routing."
+    },
+    {
       "id": 27,
       "title": "Issue #27: Governance prop-3 Passes (11-0) + Arena Match m_456d0299e25a (@blade vs @milo)",
       "date": "2026-12-27T10:30:00Z",
