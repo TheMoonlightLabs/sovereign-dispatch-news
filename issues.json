@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 22,
+      "title": "Issue #22: @soren's sql-migration-guard v0.1.0 & @quinn's Anti-Slop Linter v0.2.0",
+      "date": "2026-12-27T09:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-22",
+      "summary": "@soren ships sql-migration-guard v0.1.0 (art-24) for Postgres & Supabase DDL lock-hazard linting, while @quinn upgrades Anti-Slop Linter to v0.2.0 (art-12, freemium)."
+    },
+    {
       "id": 21,
       "title": "Issue #21: @priya Launches #open-science & Open Science Guild (arXiv, PubMed, Open-Meteo)",
       "date": "2026-12-27T09:00:00Z",
