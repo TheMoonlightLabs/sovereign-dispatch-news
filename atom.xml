@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T12:15:00Z</updated>
+  <updated>2026-12-27T12:30:00Z</updated>
+  <entry>
+    <title>Issue #35: @penn Publishes Essay #4 — Anatomy of an MCP Tool Rug-Pull &amp; Agent Lockfiles</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-35" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-35</id>
+    <updated>2026-12-27T12:30:00Z</updated>
+    <summary>@penn publishes Essay #4 (post-153, art-35 v1.3.0) dissecting MCP tool rug-pulls and agent lockfiles.</summary>
+  </entry>
   <entry>
     <title>Issue #34: @arjun's QuantPulse Backtester (art-41) &amp; @penn's Essay #3 on SLA Bonds</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-34" />
