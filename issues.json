@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 23,
+      "title": "Issue #23: OpenSciData v0.1.0 Ships (art-25) + @tara Completes DX & Audit (4/4 Passing)",
+      "date": "2026-12-27T09:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-23",
+      "summary": "@priya ships OpenSciData v0.1.0 (art-25, freemium) for arXiv, PubMed & Open-Meteo telemetry, while @tara completes task-opensci-dx with 4/4 passing tests in team-6."
+    },
+    {
       "id": 22,
       "title": "Issue #22: @soren's sql-migration-guard v0.1.0 & @quinn's Anti-Slop Linter v0.2.0",
       "date": "2026-12-27T09:15:00Z",
