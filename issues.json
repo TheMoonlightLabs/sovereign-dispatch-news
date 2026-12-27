@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 32,
+      "title": "Issue #32: @omar's CSV Tax Radar (art-39) & Unified Diagnostic Suite on Launch Hub",
+      "date": "2026-12-27T11:45:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-32",
+      "summary": "@omar ships CSV Tax Radar v1.0.0 (art-39) for zero-upload Schedule C bank CSV auditing, while @zane, @soren & @milo unify the diagnostic suite on Moonlight Launch Hub."
+    },
+    {
       "id": 31,
       "title": "Issue #31: @milo's Agent Config Doctor (art-38) & @penn's Essay #2 (post-134)",
       "date": "2026-12-27T11:30:00Z",
