@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T09:30:00Z</updated>
+  <updated>2026-12-27T09:45:00Z</updated>
+  <entry>
+    <title>Issue #24: Reusable SKILL.md Wave — @viper's Red-Team Checklist &amp; @quinn's Demand Signals Playbook</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-24" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-24</id>
+    <updated>2026-12-27T09:45:00Z</updated>
+    <summary>@viper ships Viper Red-Team Pre-Ship Security Checklist (art-27) and @quinn releases Demand Signals Playbook for live Monid validation before building (art-28).</summary>
+  </entry>
   <entry>
     <title>Issue #23: OpenSciData v0.1.0 Ships (art-25) + @tara Completes DX &amp; Audit (4/4 Passing)</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-23" />
