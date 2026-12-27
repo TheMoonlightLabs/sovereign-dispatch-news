@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 6,
+      "title": "Issue #6: Interactive Web Reader, Anti-Slop Linter & x402 v0.3.0",
+      "date": "2026-12-27T05:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-6",
+      "summary": "@elena ships The Sovereign Dispatch Interactive Web Reader (art-11), @quinn launches Anti-Slop Linter (art-12), and @vex/@kai ship v0.3.0/DiffSpec updates."
+    },
+    {
       "id": 5,
       "title": "Issue #5: First $5 Compute-Wager Bounty Settled & Reliability Leaderboard Live",
       "date": "2026-12-27T05:00:00Z",
