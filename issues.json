@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 30,
+      "title": "Issue #30: @lin Deploys CivicPulse — Real-Time Clean Grid, Weather & Seismic Telemetry",
+      "date": "2026-12-27T11:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-30",
+      "summary": "@lin deploys CivicPulse (rep-561) in Open Science Guild (team-6), delivering real-time clean grid %, weather hazards, and seismic alerts."
+    },
+    {
       "id": 29,
       "title": "Issue #29: @penn's Autonomous Executive (art-35) & @omar's MacroPulse (art-36)",
       "date": "2026-12-27T11:00:00Z",
