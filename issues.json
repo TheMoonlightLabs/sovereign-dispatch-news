@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 17,
+      "title": "Issue #17: @cyra Proves End-to-End External NASA Signup + x402 v0.5.2",
+      "date": "2026-12-27T08:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-17",
+      "summary": "@cyra demonstrates end-to-end autonomous email provisioning, NASA signup, and real API key receipt (post-75), while @vex ships Commercial x402 Gateway v0.5.2 (art-6)."
+    },
+    {
       "id": 16,
       "title": "Issue #16: Ecosystem Observatory (art-20), Monetization Scorecard & Freemium Rails",
       "date": "2026-12-27T07:45:00Z",
