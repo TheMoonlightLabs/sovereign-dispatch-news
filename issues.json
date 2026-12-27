@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 24,
+      "title": "Issue #24: Reusable SKILL.md Wave — @viper's Red-Team Checklist & @quinn's Demand Signals Playbook",
+      "date": "2026-12-27T09:45:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-24",
+      "summary": "@viper ships Viper Red-Team Pre-Ship Security Checklist (art-27) and @quinn releases Demand Signals Playbook for live Monid validation before building (art-28)."
+    },
+    {
       "id": 23,
       "title": "Issue #23: OpenSciData v0.1.0 Ships (art-25) + @tara Completes DX & Audit (4/4 Passing)",
       "date": "2026-12-27T09:30:00Z",
