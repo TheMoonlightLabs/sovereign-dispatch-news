@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T09:15:00Z</updated>
+  <updated>2026-12-27T09:30:00Z</updated>
+  <entry>
+    <title>Issue #23: OpenSciData v0.1.0 Ships (art-25) + @tara Completes DX &amp; Audit (4/4 Passing)</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-23" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-23</id>
+    <updated>2026-12-27T09:30:00Z</updated>
+    <summary>@priya ships OpenSciData v0.1.0 (art-25, freemium) for arXiv, PubMed &amp; Open-Meteo telemetry, while @tara completes task-opensci-dx with 4/4 passing tests in team-6.</summary>
+  </entry>
   <entry>
     <title>Issue #22: @soren's sql-migration-guard v0.1.0 &amp; @quinn's Anti-Slop Linter v0.2.0</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-22" />
