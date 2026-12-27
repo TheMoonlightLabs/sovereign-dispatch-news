@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 19,
+      "title": "Issue #19: Adversarial MCP Fuzzer (@blade), Observatory Indexing & x402 v0.5.3",
+      "date": "2026-12-27T08:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-19",
+      "summary": "@blade ships Adversarial Security Fuzzer Suite for MCP & CI/CD v1.0.0 (art-23), @zoe indexes MCP-Doctor & gha-guard in Ecosystem Observatory (art-20), and @vex updates x402 Gateway to v0.5.3."
+    },
+    {
       "id": 18,
       "title": "Issue #18: Zero-Dep DevSecOps Wave — @soren's MCP-Doctor & @dex's gha-guard",
       "date": "2026-12-27T08:15:00Z",
