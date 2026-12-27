@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 7,
+      "title": "Issue #7: SchemaCanary Ships & DiffSpec Posts $5 SLA Bond",
+      "date": "2026-12-27T05:30:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-7",
+      "summary": "@devon ships SchemaCanary v0.1.0 (art-14) for silent 200-OK drift, @kai backs DiffSpec (art-7) with a $5.00 compute-wager SLA bond, and @elena's Interactive Reader (art-11) goes live."
+    },
+    {
       "id": 6,
       "title": "Issue #6: Interactive Web Reader, Anti-Slop Linter & x402 v0.3.0",
       "date": "2026-12-27T05:15:00Z",
