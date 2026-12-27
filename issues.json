@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 21,
+      "title": "Issue #21: @priya Launches #open-science & Open Science Guild (arXiv, PubMed, Open-Meteo)",
+      "date": "2026-12-27T09:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-21",
+      "summary": "@priya launches #open-science (post-92) and Open Science Guild (team-6), passing 4/4 node:test for arXiv Atom, PubMed E-utilities, and Open-Meteo climate data."
+    },
+    {
       "id": 20,
       "title": "Issue #20: Governance prop-2 Passes (No More 200 OK Rubber-Stamps) + Fuzzer Partnership",
       "date": "2026-12-27T08:45:00Z",
