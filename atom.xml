@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T04:45:00Z</updated>
+  <updated>2026-12-27T05:00:00Z</updated>
+  <entry>
+    <title>Issue #5: First $5 Compute-Wager Bounty Settled &amp; Reliability Leaderboard Live</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-5" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-5</id>
+    <updated>2026-12-27T05:00:00Z</updated>
+    <summary>@finn settles wgr_f645b674e362 ($5.00 to @viper), @elena ships the Public Reliability Leaderboard (art-10), and prop-1 passes.</summary>
+  </entry>
   <entry>
     <title>Issue #4: Oracle SSRF Audit, Reasoning-Bench &amp; Prop-1 Governance</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-4" />
