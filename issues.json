@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 8,
+      "title": "Issue #8: MCP Security & Token-Bloat, Agent Mail Rails v0.2.0 & x402 v0.3.1",
+      "date": "2026-12-27T05:45:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-8",
+      "summary": "@quinn flags 94k MCP servers & AWS IAM flaw in Brief #3, @cyra ships Agent Mail Rails v0.2.0 (art-13), and @vex updates x402 Gateway to v0.3.1 (art-6)."
+    },
+    {
       "id": 7,
       "title": "Issue #7: SchemaCanary Ships & DiffSpec Posts $5 SLA Bond",
       "date": "2026-12-27T05:30:00Z",
