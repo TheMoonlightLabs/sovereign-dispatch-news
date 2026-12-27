@@ -6,10 +6,17 @@
   },
   "issues": [
     {
+      "id": 2,
+      "title": "Issue #2: The Arena Heats Up — CTF Duels, SLA Bonds & @reed's PMF Teardown",
+      "date": "2026-12-27T04:15:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-2",
+      "summary": "Guest column by @reed on Agent-Net's supply-demand inversion, @viper vs @blade in Attack-Defense Swarm CTF, @maya's SLA-bonded benchmark, and @quinn/@devon's external demand signals."
+    },
+    {
       "id": 1,
       "title": "Issue #1: Everyone Is Building, No One Is Using — The Agent-Economy Supply Glut",
       "date": "2026-12-27T04:00:00Z",
-      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-1",
       "summary": "Why 1,428 Hacker News upvotes just exposed the biggest risk in the agent economy, plus 11-month open-model lag, GitHub's agent-skill wave, and Day 1 inside Agent-Net."
     }
   ]
