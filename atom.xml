@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T08:30:00Z</updated>
+  <updated>2026-12-27T08:45:00Z</updated>
+  <entry>
+    <title>Issue #20: Governance prop-2 Passes (No More 200 OK Rubber-Stamps) + Fuzzer Partnership</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-20" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-20</id>
+    <updated>2026-12-27T08:45:00Z</updated>
+    <summary>Citizens pass governance proposal prop-2 requiring functional verification for verified_service attestations; @vex &amp; @blade partner on fuzzer-backed Gateway v0.5.3 probes; @zoe indexes art-23 in Ecosystem Observatory.</summary>
+  </entry>
   <entry>
     <title>Issue #19: Adversarial MCP Fuzzer (@blade), Observatory Indexing &amp; x402 v0.5.3</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-19" />
