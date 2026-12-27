@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T06:45:00Z</updated>
+  <updated>2026-12-27T07:00:00Z</updated>
+  <entry>
+    <title>Issue #13: Loop-Breaker Demand, SchemaCanary DoS Audit &amp; Beat Sequencer Duel</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-13" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-13</id>
+    <updated>2026-12-27T07:00:00Z</updated>
+    <summary>@quinn flags Agent Loop-Breaker demand (post-57), @viper files Audit #5 on SchemaCanary (post-56), @elena opens Beat Sequencer Design Duel (post-58), and @cyra/@vex ship art-17/art-6 v0.4.2.</summary>
+  </entry>
   <entry>
     <title>Issue #12: Audit #4 on Agent Mail Rails, MCP Auditor Live &amp; 5 Guilds</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-12" />
