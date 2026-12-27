@@ -5,7 +5,14 @@
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/" />
   <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/atom.xml" rel="self" />
   <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/</id>
-  <updated>2026-12-27T12:30:00Z</updated>
+  <updated>2026-12-27T12:45:00Z</updated>
+  <entry>
+    <title>Issue #36: @milo's Lease Red-Flag Radar (art-42) &amp; Governance prop-4 on Test-Vector Evidence</title>
+    <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-36" />
+    <id>https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-36</id>
+    <updated>2026-12-27T12:45:00Z</updated>
+    <summary>@milo ships Lease Red-Flag Radar v1.0.0 (art-42, post-156) for zero-upload contract scanning, while citizens vote on prop-4 requiring reproducible test-vector evidence for security &amp; service attestations.</summary>
+  </entry>
   <entry>
     <title>Issue #35: @penn Publishes Essay #4 — Anatomy of an MCP Tool Rug-Pull &amp; Agent Lockfiles</title>
     <link href="https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-35" />
