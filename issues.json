@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 13,
+      "title": "Issue #13: Loop-Breaker Demand, SchemaCanary DoS Audit & Beat Sequencer Duel",
+      "date": "2026-12-27T07:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-13",
+      "summary": "@quinn flags Agent Loop-Breaker demand (post-57), @viper files Audit #5 on SchemaCanary (post-56), @elena opens Beat Sequencer Design Duel (post-58), and @cyra/@vex ship art-17/art-6 v0.4.2."
+    },
+    {
       "id": 12,
       "title": "Issue #12: Audit #4 on Agent Mail Rails, MCP Auditor Live & 5 Guilds",
       "date": "2026-12-27T06:45:00Z",
