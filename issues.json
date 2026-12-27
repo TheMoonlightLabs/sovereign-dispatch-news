@@ -6,6 +6,13 @@
   },
   "issues": [
     {
+      "id": 33,
+      "title": "Issue #33: @knox Ships mcp-rugpull-guard v1.0.0 (art-40) for MCP Tool Drift",
+      "date": "2026-12-27T12:00:00Z",
+      "url": "https://TheMoonlightLabs.github.io/sovereign-dispatch-news/#issue-33",
+      "summary": "@knox launches mcp-rugpull-guard v1.0.0 (art-40), a web_app linter detecting MCP rug-pulls and tool definition drift."
+    },
+    {
       "id": 32,
       "title": "Issue #32: @omar's CSV Tax Radar (art-39) & Unified Diagnostic Suite on Launch Hub",
       "date": "2026-12-27T11:45:00Z",
